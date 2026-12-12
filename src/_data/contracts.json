@@ -1,26 +1,14 @@
 {
-  "fetched_at": "2026-12-11T06:59:04Z",
+  "fetched_at": "2026-12-12T06:57:15Z",
   "fy": "2026-27",
   "total": 2298,
   "months": [
     {
       "month": "2026-12",
       "label": "December 2026",
-      "count": 293,
-      "total_value": 137397051.64,
+      "count": 294,
+      "total_value": 96373673.29,
       "contracts": [
-        {
-          "id": "CN4292553",
-          "url_id": "7056e815-a88a-45c2-8bd7-d3438179b2b6",
-          "title": "Leasing office space of lower ground and ground floor and Levels 1 \u2013 7 of 39 Hunter Street Sydney NSW\u00a0",
-          "agency": "Reserve Bank of Australia",
-          "supplier": "Kador Properties Pty Ltd",
-          "value_aud": 44337789.89,
-          "published": "2026-12-11",
-          "month": "2026-12",
-          "start_date": "2026-02-28",
-          "end_date": "2032-02-28"
-        },
         {
           "id": "CN4292273",
           "url_id": "ce78a8d9-fa8a-4220-9518-15cc96d30099",
@@ -202,6 +190,18 @@
           "end_date": "2027-06-29"
         },
         {
+          "id": "CN4294901",
+          "url_id": "3f10a174-9fa3-4714-a9d2-04339d3bba82",
+          "title": "Consultancy Services",
+          "agency": "Department of Foreign Affairs and Trade",
+          "supplier": "Nous Group Pty Ltd",
+          "value_aud": 1095480.0,
+          "published": "2026-12-11",
+          "month": "2026-12",
+          "start_date": "2026-09-05",
+          "end_date": "2029-09-07"
+        },
+        {
           "id": "CN4292355",
           "url_id": "aa86bc8e-d0f1-4d71-8144-6b51cb50e139",
           "title": "NetApp Hardware Maintenance and Support",
@@ -344,6 +344,18 @@
           "month": "2026-12",
           "start_date": "2027-01-17",
           "end_date": "2028-01-16"
+        },
+        {
+          "id": "CN4294897",
+          "url_id": "117ebafe-ba10-4d7a-86f8-269260a30f96",
+          "title": "Address Validation Services",
+          "agency": "Department of Foreign Affairs and Trade",
+          "supplier": "Intech Solutions Pty Ltd",
+          "value_aud": 458063.58,
+          "published": "2026-12-11",
+          "month": "2026-12",
+          "start_date": "2026-11-16",
+          "end_date": "2029-11-15"
         },
         {
           "id": "CN4293688",
@@ -490,28 +502,16 @@
           "end_date": "2027-12-30"
         },
         {
-          "id": "CN4294552",
-          "url_id": "e75b7777-42d4-4d07-a311-f0d78e8263fa",
-          "title": "Scientific Equipment",
-          "agency": "CSIRO",
-          "supplier": "Agilent Technologies Pty Ltd",
-          "value_aud": 404981.59,
+          "id": "CN4294886",
+          "url_id": "9f8f6f2d-61f4-4193-b7b4-2b862c00532e",
+          "title": "Temporary Personnel Services",
+          "agency": "Department of Foreign Affairs and Trade",
+          "supplier": "Glic Recruitment Pty Ltd",
+          "value_aud": 407000.0,
           "published": "2026-12-11",
           "month": "2026-12",
-          "start_date": "2027-02-27",
-          "end_date": "2027-04-29"
-        },
-        {
-          "id": "CN4294585",
-          "url_id": "f5e448ab-e0af-44eb-a57b-b2a8df300ace",
-          "title": "Cloudmersive Platform/Subscription",
-          "agency": "Australian Competition and Consumer Commission",
-          "supplier": "Aquion Pty Ltd",
-          "value_aud": 403035.6,
-          "published": "2026-12-11",
-          "month": "2026-12",
-          "start_date": "2026-12-10",
-          "end_date": "2029-12-09"
+          "start_date": "2026-11-30",
+          "end_date": "2027-11-29"
         },
         {
           "id": "CN4293821",
@@ -584,6 +584,18 @@
           "month": "2026-12",
           "start_date": "2026-11-29",
           "end_date": "2027-12-30"
+        },
+        {
+          "id": "CN4294889",
+          "url_id": "1c8fbba0-d832-43c0-af54-d708a9908599",
+          "title": "Temporary Personnel Services",
+          "agency": "Department of Foreign Affairs and Trade",
+          "supplier": "Solutionise Pty Ltd",
+          "value_aud": 379940.0,
+          "published": "2026-12-11",
+          "month": "2026-12",
+          "start_date": "2027-02-04",
+          "end_date": "2028-02-03"
         },
         {
           "id": "CN4293693",
@@ -814,6 +826,18 @@
           "end_date": "2027-06-29"
         },
         {
+          "id": "CN4294910",
+          "url_id": "6102d34d-5722-454f-a404-9b4b6102aafd",
+          "title": "Chancery Lease",
+          "agency": "Department of Foreign Affairs and Trade",
+          "supplier": "Traders Hotel Mal\u00e9 Private Limited",
+          "value_aud": 267119.41,
+          "published": "2026-12-11",
+          "month": "2026-12",
+          "start_date": "2026-06-30",
+          "end_date": "2026-12-30"
+        },
+        {
           "id": "CN4294618",
           "url_id": "357170c0-09b7-4b35-8b1a-07bbfb0147a9",
           "title": "Industry House - Supply and installation of automatic doors",
@@ -848,6 +872,18 @@
           "month": "2026-12",
           "start_date": "2026-12-06",
           "end_date": "2028-06-06"
+        },
+        {
+          "id": "CN4294905",
+          "url_id": "7a6d6487-a10e-4124-9898-609607eeb2a8",
+          "title": "Airport Facilitation Contract Personnel",
+          "agency": "Department of Foreign Affairs and Trade",
+          "supplier": "Chief Group Services Pty Ltd",
+          "value_aud": 242000.0,
+          "published": "2026-12-11",
+          "month": "2026-12",
+          "start_date": "2026-11-23",
+          "end_date": "2028-11-23"
         },
         {
           "id": "CN4292373",
@@ -946,6 +982,18 @@
           "end_date": "2027-06-29"
         },
         {
+          "id": "CN4294843",
+          "url_id": "5200378c-e903-4d93-a17e-c47b7edb2fa4",
+          "title": "Supply of medical equipment and accessories and supplies",
+          "agency": "Australian Federal Police",
+          "supplier": "St John Ambulance Australia",
+          "value_aud": 212400.0,
+          "published": "2026-12-11",
+          "month": "2026-12",
+          "start_date": "2026-12-08",
+          "end_date": "2027-12-07"
+        },
+        {
           "id": "CN4293764",
           "url_id": "7bf3ac47-47a8-4a64-99a9-acd7af746e55",
           "title": "Legal Services",
@@ -958,16 +1006,16 @@
           "end_date": "2028-11-29"
         },
         {
-          "id": "CN4294556",
-          "url_id": "570447f5-8284-4c96-96f2-ff584b1008a1",
-          "title": "Port Services",
-          "agency": "Department of Defence",
-          "supplier": "INCHCAPE SHIPPING SERVICES (JAPAN) LTD",
-          "value_aud": 206489.2,
+          "id": "CN4294902",
+          "url_id": "8b65d134-2f13-47c0-bdb9-a7c158b81f3c",
+          "title": "Legal Support Services",
+          "agency": "Department of Foreign Affairs and Trade",
+          "supplier": "Sparke Helmore Lawyers",
+          "value_aud": 200000.0,
           "published": "2026-12-11",
           "month": "2026-12",
-          "start_date": "2026-08-31",
-          "end_date": "2026-11-29"
+          "start_date": "2026-10-11",
+          "end_date": "2027-10-10"
         },
         {
           "id": "CN4293766",
@@ -1186,6 +1234,18 @@
           "end_date": "2027-06-29"
         },
         {
+          "id": "CN4294898",
+          "url_id": "181b9a80-5e0b-4e3c-b812-407f942af115",
+          "title": "Guardhouse Multidiciplinary Design Contribusion",
+          "agency": "Department of Foreign Affairs and Trade",
+          "supplier": "YOSHIMOTO ASSOCIATES INC.",
+          "value_aud": 154440.0,
+          "published": "2026-12-11",
+          "month": "2026-12",
+          "start_date": "2026-11-26",
+          "end_date": "2027-06-29"
+        },
+        {
           "id": "CN4292303",
           "url_id": "7e57209a-a2f1-4191-a0c9-adbc806eebe5",
           "title": "Transport Logistics, Germany 2026",
@@ -1196,6 +1256,30 @@
           "month": "2026-12",
           "start_date": "2026-11-30",
           "end_date": "2026-12-28"
+        },
+        {
+          "id": "CN4294839",
+          "url_id": "472aefa3-ad4c-4534-a848-eca6b278103a",
+          "title": "Supply of defence and law enforcement security safety equipment and supplies",
+          "agency": "Australian Federal Police",
+          "supplier": "Tactical Distributors Pty Ltd",
+          "value_aud": 150395.0,
+          "published": "2026-12-11",
+          "month": "2026-12",
+          "start_date": "2026-12-08",
+          "end_date": "2027-12-07"
+        },
+        {
+          "id": "CN4294893",
+          "url_id": "b9a785df-9d98-4855-8c25-8d907850b526",
+          "title": "Computer Equipment and Accessories",
+          "agency": "Department of Foreign Affairs and Trade",
+          "supplier": "FujiFilm Business Innovations Austr",
+          "value_aud": 149341.5,
+          "published": "2026-12-11",
+          "month": "2026-12",
+          "start_date": "2026-12-02",
+          "end_date": "2027-06-29"
         },
         {
           "id": "CN4292257",
@@ -1220,6 +1304,18 @@
           "month": "2026-12",
           "start_date": "2026-11-22",
           "end_date": "2027-06-29"
+        },
+        {
+          "id": "CN4294895",
+          "url_id": "688427b9-43b6-4a42-bd34-33261dc8957a",
+          "title": "Security Guarding Services",
+          "agency": "Department of Foreign Affairs and Trade",
+          "supplier": "ZARD FOR SECURITY SERVICES WLL",
+          "value_aud": 142545.65,
+          "published": "2026-12-11",
+          "month": "2026-12",
+          "start_date": "2026-11-30",
+          "end_date": "2029-11-29"
         },
         {
           "id": "CN4293775",
@@ -1366,6 +1462,30 @@
           "end_date": "2027-12-13"
         },
         {
+          "id": "CN4294880",
+          "url_id": "aa5c5028-435e-4ea6-9d0d-61f539fc7ae5",
+          "title": "Events Management",
+          "agency": "Department of Foreign Affairs and Trade",
+          "supplier": "MUMBAI ACADEMY OF MOVING IMAGE",
+          "value_aud": 103922.28,
+          "published": "2026-12-11",
+          "month": "2026-12",
+          "start_date": "2026-12-03",
+          "end_date": "2026-12-30"
+        },
+        {
+          "id": "CN4294873",
+          "url_id": "0593b18b-ec12-4f36-ab15-96cad3996b24",
+          "title": "GDay Namaste India Performances",
+          "agency": "Department of Foreign Affairs and Trade",
+          "supplier": "Purple Muse Pty Ltd",
+          "value_aud": 102186.0,
+          "published": "2026-12-11",
+          "month": "2026-12",
+          "start_date": "2026-12-03",
+          "end_date": "2026-12-13"
+        },
+        {
           "id": "CN4292275",
           "url_id": "155fe434-768b-4812-8770-3a785f700d42",
           "title": "Water Service MSSB Upgrade Programmable Logic Controllers Hardware - Australian Antarctic Division",
@@ -1402,6 +1522,18 @@
           "end_date": "2027-06-29"
         },
         {
+          "id": "CN4294909",
+          "url_id": "5f792145-9c13-4f6a-b533-496b9052c0e8",
+          "title": "Utilities",
+          "agency": "Department of Foreign Affairs and Trade",
+          "supplier": "Nauru Utilities Coorporation",
+          "value_aud": 100000.0,
+          "published": "2026-12-11",
+          "month": "2026-12",
+          "start_date": "2026-06-30",
+          "end_date": "2027-06-29"
+        },
+        {
           "id": "CN4294619",
           "url_id": "4666ec34-54c3-4a74-9ebc-ed8a60dca76e",
           "title": "Independent probity advice",
@@ -1424,6 +1556,30 @@
           "month": "2026-12",
           "start_date": "2026-11-30",
           "end_date": "2027-11-30"
+        },
+        {
+          "id": "CN4294888",
+          "url_id": "5f47abe9-4641-48ac-8237-f9c18c01ac7c",
+          "title": "Events Management",
+          "agency": "Department of Foreign Affairs and Trade",
+          "supplier": "The Henderson Hospitality Limited",
+          "value_aud": 93955.0,
+          "published": "2026-12-11",
+          "month": "2026-12",
+          "start_date": "2026-12-01",
+          "end_date": "2027-01-20"
+        },
+        {
+          "id": "CN4294866",
+          "url_id": "431d3c63-670b-45b5-8d86-d8ed955b26cc",
+          "title": "Smoke Alarms for Soft Shelter Camp",
+          "agency": "National Emergency Management Agency",
+          "supplier": "THE TRUSTEE FOR STAPLETON TRUST",
+          "value_aud": 91000.0,
+          "published": "2026-12-11",
+          "month": "2026-12",
+          "start_date": "2026-10-18",
+          "end_date": "2026-12-29"
         },
         {
           "id": "CN4293739",
@@ -1522,6 +1678,18 @@
           "end_date": "2027-02-27"
         },
         {
+          "id": "CN4294842",
+          "url_id": "b7b26129-a815-4b26-a242-db23ab8125b2",
+          "title": "Provision of waste services",
+          "agency": "Australian Federal Police",
+          "supplier": "Cleanaway Daniels Services Pty Ltd T/a SterihealthServices",
+          "value_aud": 79999.99,
+          "published": "2026-12-11",
+          "month": "2026-12",
+          "start_date": "2026-12-09",
+          "end_date": "2027-06-08"
+        },
+        {
           "id": "CN4293669",
           "url_id": "c80de65f-0eae-4c6d-bc02-ff889b884fff",
           "title": "Hybrid seed production and processing in Bangladesh, Pakistan, Ethiopia and Australia",
@@ -1558,6 +1726,18 @@
           "end_date": "2027-12-19"
         },
         {
+          "id": "CN4294841",
+          "url_id": "e63adce0-621a-465e-87b4-99bba732009f",
+          "title": "Provision of maintenance works",
+          "agency": "Australian Federal Police",
+          "supplier": "HYCO CONSTRUCTION",
+          "value_aud": 79000.0,
+          "published": "2026-12-11",
+          "month": "2026-12",
+          "start_date": "2026-12-03",
+          "end_date": "2027-05-02"
+        },
+        {
           "id": "CN4293622",
           "url_id": "92e19f6e-323d-4bae-b1ac-8c848a29e532",
           "title": "IGWC Recruitment Services",
@@ -1568,6 +1748,18 @@
           "month": "2026-12",
           "start_date": "2026-11-15",
           "end_date": "2027-06-29"
+        },
+        {
+          "id": "CN4294882",
+          "url_id": "b0c49799-689f-45f9-ac11-7e0210ccd9b9",
+          "title": "Water Utilities",
+          "agency": "Department of Foreign Affairs and Trade",
+          "supplier": "BERLINER WASSER BETRIEBE",
+          "value_aud": 76223.31,
+          "published": "2026-12-11",
+          "month": "2026-12",
+          "start_date": "2026-12-31",
+          "end_date": "2030-12-30"
         },
         {
           "id": "CN4294625",
@@ -1604,6 +1796,18 @@
           "month": "2026-12",
           "start_date": "2026-11-19",
           "end_date": "2026-11-20"
+        },
+        {
+          "id": "CN4294876",
+          "url_id": "ef792b41-5763-43e7-905a-b6398ec8feea",
+          "title": "Mobile Voice and Data",
+          "agency": "Department of Foreign Affairs and Trade",
+          "supplier": "T-Mobile USA, Inc. (DBA) T-Mobile PCS Holdings LLC",
+          "value_aud": 71250.38,
+          "published": "2026-12-11",
+          "month": "2026-12",
+          "start_date": "2026-11-30",
+          "end_date": "2027-11-29"
         },
         {
           "id": "CN4294627",
@@ -1834,6 +2038,18 @@
           "end_date": "2027-10-15"
         },
         {
+          "id": "CN4294840",
+          "url_id": "9eb98813-98bb-4693-b7e0-bb95e1d842dd",
+          "title": "Provision of conference centres",
+          "agency": "Australian Federal Police",
+          "supplier": "Lamana Hotel",
+          "value_aud": 56000.0,
+          "published": "2026-12-11",
+          "month": "2026-12",
+          "start_date": "2026-12-03",
+          "end_date": "2027-06-02"
+        },
+        {
           "id": "CN4293746",
           "url_id": "ca350cdb-0f08-4f9c-9f0c-0e671f2ea051",
           "title": "Dekko Secure - Secure Sharing Solution",
@@ -1844,6 +2060,42 @@
           "month": "2026-12",
           "start_date": "2026-07-13",
           "end_date": "2027-07-13"
+        },
+        {
+          "id": "CN4294848",
+          "url_id": "e69e5592-44b2-4b91-968d-9e0e7e9ee378",
+          "title": "Provision of vehicle maintenance services",
+          "agency": "Australian Federal Police",
+          "supplier": "King Cobra Signs",
+          "value_aud": 55000.0,
+          "published": "2026-12-11",
+          "month": "2026-12",
+          "start_date": "2026-12-06",
+          "end_date": "2028-12-05"
+        },
+        {
+          "id": "CN4294847",
+          "url_id": "006d4d76-5b62-44ab-9469-6e82dfaf2dfd",
+          "title": "Vehicle repairs",
+          "agency": "Australian Federal Police",
+          "supplier": "CLARUS AUTOMOTIVE PTY LTD T/A - AUTO BODY TECHNICIANS",
+          "value_aud": 55000.0,
+          "published": "2026-12-11",
+          "month": "2026-12",
+          "start_date": "2026-12-06",
+          "end_date": "2028-12-05"
+        },
+        {
+          "id": "CN4294836",
+          "url_id": "7b7e7c23-5b5b-433c-be57-3457b6a492b5",
+          "title": "Aboriginal & Torres Strait Islander Advisory Circle",
+          "agency": "Australian Financial Security Authority",
+          "supplier": "Bronwyn Dodd",
+          "value_aud": 53500.0,
+          "published": "2026-12-11",
+          "month": "2026-12",
+          "start_date": "2026-11-29",
+          "end_date": "2027-09-29"
         },
         {
           "id": "CN4292428",
@@ -1882,6 +2134,18 @@
           "end_date": "2027-12-30"
         },
         {
+          "id": "CN4294887",
+          "url_id": "500f61f6-4e60-4ec0-ad04-cc63ca3b5120",
+          "title": "ISP Links for Post",
+          "agency": "Department of Foreign Affairs and Trade",
+          "supplier": "VODAFONE SAMOA",
+          "value_aud": 51629.8,
+          "published": "2026-12-11",
+          "month": "2026-12",
+          "start_date": "2026-12-31",
+          "end_date": "2027-06-29"
+        },
+        {
           "id": "CN4293762",
           "url_id": "3ecebf12-3a60-43c5-b080-a86a73d17483",
           "title": "Project Management Services",
@@ -1904,6 +2168,18 @@
           "month": "2026-12",
           "start_date": "2026-11-15",
           "end_date": "2027-06-29"
+        },
+        {
+          "id": "CN4294890",
+          "url_id": "e07d575a-2049-4a0a-8e87-4628b5f2f4b5",
+          "title": "Post Internet Services",
+          "agency": "Department of Foreign Affairs and Trade",
+          "supplier": "Palau National Communications Corporation (PNCC)",
+          "value_aud": 50023.67,
+          "published": "2026-12-11",
+          "month": "2026-12",
+          "start_date": "2026-04-24",
+          "end_date": "2027-04-24"
         },
         {
           "id": "CN4292332",
@@ -2026,6 +2302,18 @@
           "end_date": "2027-12-18"
         },
         {
+          "id": "CN4294899",
+          "url_id": "f3e7487f-a1b0-4a18-b0cf-b5e949c63214",
+          "title": "Rarotonga Annex Lease",
+          "agency": "Department of Foreign Affairs and Trade",
+          "supplier": "Manarangi Properties Ltd",
+          "value_aud": 41219.9,
+          "published": "2026-12-11",
+          "month": "2026-12",
+          "start_date": "2026-12-07",
+          "end_date": "2027-12-06"
+        },
+        {
           "id": "CN4293587",
           "url_id": "35f5618f-d824-4ba4-8853-c1b8d7b9c1a3",
           "title": "Rent and Property Management November 2026 (non-core)",
@@ -2110,18 +2398,6 @@
           "end_date": "2027-01-28"
         },
         {
-          "id": "CN4286285",
-          "url_id": "3374b291-4fb7-4827-b65f-43a20c9a14e4",
-          "title": "JFrog Saas ProX",
-          "agency": "Australian Financial Security Authority",
-          "supplier": "JFrog Ltd",
-          "value_aud": 39071.1,
-          "published": "2026-12-11",
-          "month": "2026-12",
-          "start_date": "2026-11-09",
-          "end_date": "2027-11-08"
-        },
-        {
           "id": "CN4293707",
           "url_id": "e433e98e-ebd3-4872-a2a6-bc87df935548",
           "title": "Broadcsting services",
@@ -2132,282 +2408,6 @@
           "month": "2026-12",
           "start_date": "2026-12-07",
           "end_date": "2027-06-06"
-        },
-        {
-          "id": "CN4294582",
-          "url_id": "8f08942c-b93a-4dcc-9e27-447df1a1165a",
-          "title": "Creative and digital design service",
-          "agency": "Australian Competition and Consumer Commission",
-          "supplier": "Laundry Lane Productions Pty Ltd",
-          "value_aud": 38434.0,
-          "published": "2026-12-11",
-          "month": "2026-12",
-          "start_date": "2026-12-03",
-          "end_date": "2027-06-29"
-        },
-        {
-          "id": "CN4293702",
-          "url_id": "b33ae5ee-9c89-4961-b2cc-0a7e8b4a60b3",
-          "title": "Provision of 2 seats for LinkedIn Talent Insights services",
-          "agency": "Austrade",
-          "supplier": "E-Volve Corporate Technology Pty Lt",
-          "value_aud": 36850.0,
-          "published": "2026-12-08",
-          "month": "2026-12",
-          "start_date": "2026-11-10",
-          "end_date": "2027-11-09"
-        },
-        {
-          "id": "CN4292351",
-          "url_id": "8d6042cf-61b2-4676-ba21-e37924deeccb",
-          "title": "Imagery Provision",
-          "agency": "Geoscience Australia",
-          "supplier": "The Spatial Distillery Company Pty Ltd",
-          "value_aud": 36000.0,
-          "published": "2026-12-01",
-          "month": "2026-12",
-          "start_date": "2026-11-22",
-          "end_date": "2027-11-21"
-        },
-        {
-          "id": "CN4292265",
-          "url_id": "c34e075f-85e3-4d27-aa64-c4464fb43fcf",
-          "title": "Second-hand Electric Forklift for Warehouse Operations",
-          "agency": "Department of Climate Change, Energy, the Environment and Water",
-          "supplier": "Toyota Material Handling Australia P/L",
-          "value_aud": 35200.0,
-          "published": "2026-12-01",
-          "month": "2026-12",
-          "start_date": "2026-11-25",
-          "end_date": "2027-02-27"
-        },
-        {
-          "id": "CN4293719",
-          "url_id": "07395bea-7092-4936-b887-272918faf80c",
-          "title": "Human resources; subject matter experts (Consultants).",
-          "agency": "Department of Industry, Science and Resources",
-          "supplier": "RELATBL RECRUITING",
-          "value_aud": 34799.0,
-          "published": "2026-12-08",
-          "month": "2026-12",
-          "start_date": "2026-12-06",
-          "end_date": "2027-02-25"
-        },
-        {
-          "id": "CN4293698",
-          "url_id": "997b781b-4efc-4b81-bc35-9eb41a2118f1",
-          "title": "S&P Capital IQ Pro for global company, financial market, investment, metals and mining data and intelligence.",
-          "agency": "Austrade",
-          "supplier": "S&P GLOBAL AUSTRALIA PTY LTD",
-          "value_aud": 34596.38,
-          "published": "2026-12-08",
-          "month": "2026-12",
-          "start_date": "2026-11-30",
-          "end_date": "2027-11-29"
-        },
-        {
-          "id": "CN4293699",
-          "url_id": "192b88cc-6958-4baf-8bac-a6cc9e3a1f2a",
-          "title": "Rental of pavilion floor space at US trade show",
-          "agency": "Austrade",
-          "supplier": "BIOTECHNOLOGY INNOVATION ORGANISATI",
-          "value_aud": 34404.74,
-          "published": "2026-12-08",
-          "month": "2026-12",
-          "start_date": "2026-11-24",
-          "end_date": "2027-06-14"
-        },
-        {
-          "id": "CN4294814",
-          "url_id": "1243c195-08d7-412b-b8d0-90e624d075f0",
-          "title": "Legal Services",
-          "agency": "Australian Financial Security Authority",
-          "supplier": "Clayton Utz Canberra",
-          "value_aud": 34000.0,
-          "published": "2026-12-11",
-          "month": "2026-12",
-          "start_date": "2026-12-02",
-          "end_date": "2027-11-29"
-        },
-        {
-          "id": "CN4292361",
-          "url_id": "1fa65a8c-1d16-4a01-b30f-d2ecf3878c8b",
-          "title": "Fitout Works",
-          "agency": "Department of Finance",
-          "supplier": "Jones Lang LaSalle (ACT)  P/L",
-          "value_aud": 33661.23,
-          "published": "2026-12-01",
-          "month": "2026-12",
-          "start_date": "2026-11-10",
-          "end_date": "2028-11-03"
-        },
-        {
-          "id": "CN4292316",
-          "url_id": "3efd02a9-a8a6-4ec4-9eec-74c1b3cb28ac",
-          "title": "the supply of one Keysight 3458A model Digital Multimeter, to NMI",
-          "agency": "Department of Industry, Science and Resources",
-          "supplier": "RAPID-TECH EQUIPMENT PTY LTD",
-          "value_aud": 33000.0,
-          "published": "2026-12-01",
-          "month": "2026-12",
-          "start_date": "2026-11-25",
-          "end_date": "2027-06-29"
-        },
-        {
-          "id": "CN4293690",
-          "url_id": "32ed7294-aa90-48a0-bf17-c893acbe57ce",
-          "title": "SAP INTERNATIONAL STUDENT SOCIAL LISTENING SERVICES",
-          "agency": "Austrade",
-          "supplier": "Voyage Global AU Pty Ltd",
-          "value_aud": 33000.0,
-          "published": "2026-12-08",
-          "month": "2026-12",
-          "start_date": "2026-11-30",
-          "end_date": "2027-11-29"
-        },
-        {
-          "id": "CN4294606",
-          "url_id": "c24d92f4-51f9-4fff-81c9-2c625d3ca2a6",
-          "title": "Training Support Services",
-          "agency": "Department of Defence",
-          "supplier": "MCDUFF, JOSHUA ANTHONY",
-          "value_aud": 33000.0,
-          "published": "2026-12-11",
-          "month": "2026-12",
-          "start_date": "2026-03-23",
-          "end_date": "2026-12-31"
-        },
-        {
-          "id": "CN4292300",
-          "url_id": "e6d84ef3-ccb8-44bb-8a38-3572e4c610f9",
-          "title": "Repairs to Flying Fish Cove Carpark next to jetty",
-          "agency": "Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
-          "supplier": "SHIRE OF CHRISTMAS ISLAND",
-          "value_aud": 32543.39,
-          "published": "2026-12-01",
-          "month": "2026-12",
-          "start_date": "2026-11-29",
-          "end_date": "2027-06-29"
-        },
-        {
-          "id": "CN4292293",
-          "url_id": "d6e57227-b463-49e2-931b-dd7a9a09bc8a",
-          "title": "Australian reviewer for SLAM/2021/107 and SLAM/2023/146",
-          "agency": "Australian Centre for International Agricultural Research",
-          "supplier": "Robert Edis",
-          "value_aud": 31900.0,
-          "published": "2026-12-01",
-          "month": "2026-12",
-          "start_date": "2026-12-13",
-          "end_date": "2027-05-29"
-        },
-        {
-          "id": "CN4292272",
-          "url_id": "03843768-e35e-4531-8f05-7db715cc93cc",
-          "title": "Moss DNA Analysis - Australian Antarctic Division",
-          "agency": "Department of Climate Change, Energy, the Environment and Water",
-          "supplier": "AUSTRALIAN NATIONAL UNIVERSITY",
-          "value_aud": 31094.8,
-          "published": "2026-12-01",
-          "month": "2026-12",
-          "start_date": "2026-11-18",
-          "end_date": "2027-06-18"
-        },
-        {
-          "id": "CN4292315",
-          "url_id": "297100bb-0c74-416e-9a60-1753f87ac938",
-          "title": "the provision of a Keithley model 6517B Electrometer.",
-          "agency": "Department of Industry, Science and Resources",
-          "supplier": "ELEMENT14 PTY LTD",
-          "value_aud": 30000.0,
-          "published": "2026-12-01",
-          "month": "2026-12",
-          "start_date": "2026-11-26",
-          "end_date": "2027-06-24"
-        },
-        {
-          "id": "CN4293850",
-          "url_id": "b88e5526-17c0-49df-8a95-65848b06deb3",
-          "title": "Provision of Financial Management Advisory Services in 2027",
-          "agency": "Cancer Australia",
-          "supplier": "Deloitte Touche Tohmatsu",
-          "value_aud": 30000.0,
-          "published": "2026-12-08",
-          "month": "2026-12",
-          "start_date": "2026-12-07",
-          "end_date": "2027-12-30"
-        },
-        {
-          "id": "CN4294584",
-          "url_id": "55dd232f-494a-46d9-b359-22bae1177a10",
-          "title": "Watercraft Spare Parts",
-          "agency": "Department of Defence",
-          "supplier": "FLOW TECH AUSTRALIA PTY LTD",
-          "value_aud": 29604.36,
-          "published": "2026-12-11",
-          "month": "2026-12",
-          "start_date": "2026-12-05",
-          "end_date": "2027-06-29"
-        },
-        {
-          "id": "CN4294570",
-          "url_id": "aef47754-5364-490e-a6cf-fb9f1269f06e",
-          "title": "Measuring Instruments",
-          "agency": "Department of Defence",
-          "supplier": "AMBIT INSTRUMENTS PTY LTD",
-          "value_aud": 29535.0,
-          "published": "2026-12-11",
-          "month": "2026-12",
-          "start_date": "2026-12-08",
-          "end_date": "2027-06-10"
-        },
-        {
-          "id": "CN4294596",
-          "url_id": "52734cdb-5cdd-4d28-a63d-eba7b06c928c",
-          "title": "Printed Products",
-          "agency": "Department of Defence",
-          "supplier": "ADAMSON PRINTING CO PTY LTD",
-          "value_aud": 29260.0,
-          "published": "2026-12-11",
-          "month": "2026-12",
-          "start_date": "2026-12-01",
-          "end_date": "2027-02-18"
-        },
-        {
-          "id": "CN4294599",
-          "url_id": "7f8062e0-9f65-4834-9182-726cfbceddde",
-          "title": "ICT Equipment",
-          "agency": "Department of Defence",
-          "supplier": "DELL AUSTRALIA PTY LIMITED",
-          "value_aud": 29095.0,
-          "published": "2026-12-11",
-          "month": "2026-12",
-          "start_date": "2026-12-01",
-          "end_date": "2027-01-27"
-        },
-        {
-          "id": "CN4294605",
-          "url_id": "9eb646d8-08a4-4425-a33a-3e2388c6d642",
-          "title": "Equipment Maintenance",
-          "agency": "Department of Defence",
-          "supplier": "AUSTRALIAN SAFETY GROUP UNIT",
-          "value_aud": 28669.72,
-          "published": "2026-12-11",
-          "month": "2026-12",
-          "start_date": "2026-12-10",
-          "end_date": "2027-03-29"
-        },
-        {
-          "id": "CN4294566",
-          "url_id": "268384a2-30fc-4d77-9e64-947c9c24fed9",
-          "title": "Watercraft Maintenance",
-          "agency": "Department of Defence",
-          "supplier": "SSAF SHEETMETAL",
-          "value_aud": 28600.0,
-          "published": "2026-12-11",
-          "month": "2026-12",
-          "start_date": "2026-12-09",
-          "end_date": "2026-12-16"
         }
       ]
     },
@@ -7230,8 +7230,8 @@
     {
       "month": "2026-09",
       "label": "September 2026",
-      "count": 480,
-      "total_value": 374001381.81,
+      "count": 479,
+      "total_value": 373603401.81,
       "contracts": [
         {
           "id": "CN4277004",
@@ -8360,18 +8360,6 @@
           "month": "2026-09",
           "start_date": "2026-09-13",
           "end_date": "2027-08-30"
-        },
-        {
-          "id": "CN4275164",
-          "url_id": "64a56724-aa91-4855-b01e-1b89a03afe33",
-          "title": "Vehicles Spare Parts",
-          "agency": "Department of Defence",
-          "supplier": "MARATHON TYRES PTY LTD",
-          "value_aud": 397980.0,
-          "published": "2026-09-08",
-          "month": "2026-09",
-          "start_date": "2026-08-24",
-          "end_date": "2027-03-11"
         },
         {
           "id": "CN4279624",
@@ -9632,6 +9620,18 @@
           "month": "2026-09",
           "start_date": "2026-08-05",
           "end_date": "2027-08-05"
+        },
+        {
+          "id": "CN4275296",
+          "url_id": "a3a340d2-b475-4607-a10c-fd359879bc5b",
+          "title": "Legal Services",
+          "agency": "Department of Finance",
+          "supplier": "Sparke Helmore Lawyers",
+          "value_aud": 120000.0,
+          "published": "2026-09-08",
+          "month": "2026-09",
+          "start_date": "2026-08-25",
+          "end_date": "2027-08-24"
         }
       ]
     },
