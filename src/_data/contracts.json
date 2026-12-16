@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-16T06:54:41Z",
+  "fetched_at": "2026-12-16T22:04:54Z",
   "fy": "2026-27",
-  "total": 2394,
+  "total": 2393,
   "months": [
     {
       "month": "2026-12",
       "label": "December 2026",
       "count": 393,
-      "total_value": 143201255.36,
+      "total_value": 141252142.42,
       "contracts": [
         {
           "id": "CN4292273",
@@ -68,18 +68,6 @@
           "month": "2026-12",
           "start_date": "2026-12-01",
           "end_date": "2030-01-13"
-        },
-        {
-          "id": "CN4295811",
-          "url_id": "cbff4558-5876-454c-8c7e-6a28007f955d",
-          "title": "Product Support Services",
-          "agency": "Department of Defence",
-          "supplier": "AURIZN DEFENCE PTY LTD",
-          "value_aud": 5199480.24,
-          "published": "2026-12-16",
-          "month": "2026-12",
-          "start_date": "2026-11-28",
-          "end_date": "2028-11-27"
         },
         {
           "id": "CN4295578",
@@ -250,6 +238,18 @@
           "end_date": "2029-04-11"
         },
         {
+          "id": "CN4295961",
+          "url_id": "251db6b8-6018-46c2-b379-e83236d66935",
+          "title": "Governance in Development Helpdesk Phase 3 (GDH3) (Global)",
+          "agency": "Department of Foreign Affairs and Trade - Australian Aid Program",
+          "supplier": "ABT ASSOCIATES PTY LTD",
+          "value_aud": 1155000.0,
+          "published": "2026-12-16",
+          "month": "2026-12",
+          "start_date": "2026-12-13",
+          "end_date": "2029-12-13"
+        },
+        {
           "id": "CN4295584",
           "url_id": "4b9f5b2f-cb2c-44cd-a330-70a999a57584",
           "title": "Software Support Services",
@@ -308,6 +308,18 @@
           "month": "2026-12",
           "start_date": "2026-11-29",
           "end_date": "2027-11-28"
+        },
+        {
+          "id": "CN4295980",
+          "url_id": "6ff1edc7-8d39-4d5f-9cf8-db3bce33bc56",
+          "title": "El Nino WASH equipment and supplies  (Papua New Guinea)",
+          "agency": "Department of Foreign Affairs and Trade - Australian Aid Program",
+          "supplier": "TETRA TECH INTERNATIONAL DEVELOPMENT PTY LTD",
+          "value_aud": 936100.0,
+          "published": "2026-12-16",
+          "month": "2026-12",
+          "start_date": "2026-12-15",
+          "end_date": "2028-06-06"
         },
         {
           "id": "CN4293761",
@@ -466,16 +478,28 @@
           "end_date": "2027-01-28"
         },
         {
-          "id": "CN4295843",
-          "url_id": "c254be70-7644-4b96-9b3d-eb6b7898e25a",
-          "title": "LH - ETG - Software Development Manager",
-          "agency": "Australian Electoral Commission",
-          "supplier": "1LM PTY LTD",
-          "value_aud": 577121.6,
+          "id": "CN4295973",
+          "url_id": "eacfaf26-a80e-4272-93f6-3b99da7fe8de",
+          "title": "Logistics and supplies response to Nepal flash flooding (Nepal)",
+          "agency": "Department of Foreign Affairs and Trade - Australian Aid Program",
+          "supplier": "TETRA TECH INTERNATIONAL DEVELOPMENT PTY LTD",
+          "value_aud": 565450.2,
           "published": "2026-12-16",
           "month": "2026-12",
-          "start_date": "2026-12-07",
-          "end_date": "2027-12-30"
+          "start_date": "2026-12-09",
+          "end_date": "2028-02-29"
+        },
+        {
+          "id": "CN4295965",
+          "url_id": "03d23af0-016a-43e1-8a98-84e58a5e29bf",
+          "title": "ANCP Accreditation Services (Global)",
+          "agency": "Department of Foreign Affairs and Trade - Australian Aid Program",
+          "supplier": "MICHELLE BESLEY (TA COLLECTIVE INSIGHTS CONSULTING)",
+          "value_aud": 546232.4,
+          "published": "2026-12-16",
+          "month": "2026-12",
+          "start_date": "2026-11-30",
+          "end_date": "2029-10-30"
         },
         {
           "id": "CN4295868",
@@ -682,6 +706,18 @@
           "end_date": "2027-12-22"
         },
         {
+          "id": "CN4295968",
+          "url_id": "39ceac48-799c-40a9-9531-88e57822846b",
+          "title": "El Ni?o prepositioning (Australia)",
+          "agency": "Department of Foreign Affairs and Trade - Australian Aid Program",
+          "supplier": "TETRA TECH INTERNATIONAL DEVELOPMENT PTY LTD",
+          "value_aud": 429558.56,
+          "published": "2026-12-16",
+          "month": "2026-12",
+          "start_date": "2026-12-10",
+          "end_date": "2027-12-10"
+        },
+        {
           "id": "CN4295853",
           "url_id": "7be41b1d-3a80-4369-9c6d-bbd093d9093f",
           "title": "Develop Near Surface Disposal Facility Concept of Operations.",
@@ -694,16 +730,16 @@
           "end_date": "2027-06-29"
         },
         {
-          "id": "CN4295808",
-          "url_id": "cb16ee29-8066-45ca-84b5-80c73e4969f5",
-          "title": "Scientific Equipment",
-          "agency": "Department of Defence",
-          "supplier": "ADEPT TURNKEY PTY LTD",
-          "value_aud": 421740.0,
+          "id": "CN4295952",
+          "url_id": "5c658aa7-404a-4a20-90ef-1ddb5f4b1449",
+          "title": "ANCP Accreditation Services (Global)",
+          "agency": "Department of Foreign Affairs and Trade - Australian Aid Program",
+          "supplier": "ANN ELIZABETH KENNEDY",
+          "value_aud": 424153.16,
           "published": "2026-12-16",
           "month": "2026-12",
-          "start_date": "2026-11-26",
-          "end_date": "2026-12-30"
+          "start_date": "2026-11-22",
+          "end_date": "2029-10-30"
         },
         {
           "id": "CN4292423",
@@ -716,6 +752,18 @@
           "month": "2026-12",
           "start_date": "2026-11-30",
           "end_date": "2027-12-30"
+        },
+        {
+          "id": "CN4295953",
+          "url_id": "a32c0dcd-c558-4111-9983-437cc2345014",
+          "title": "ANCP Accreditation Services (Global)",
+          "agency": "Department of Foreign Affairs and Trade - Australian Aid Program",
+          "supplier": "CORNERPIECE",
+          "value_aud": 402677.32,
+          "published": "2026-12-16",
+          "month": "2026-12",
+          "start_date": "2026-11-22",
+          "end_date": "2029-10-30"
         },
         {
           "id": "CN4295564",
@@ -752,6 +800,18 @@
           "month": "2026-12",
           "start_date": "2026-12-02",
           "end_date": "2028-06-29"
+        },
+        {
+          "id": "CN4295956",
+          "url_id": "6a443a2e-0bf3-4dff-a2ed-c77c05df30c2",
+          "title": "ANCP Accreditation Services (Global)",
+          "agency": "Department of Foreign Affairs and Trade - Australian Aid Program",
+          "supplier": "PEEKAY CONSOLIDATED PTY LTD ATF GK SIMKISS FAMILY TRUST",
+          "value_aud": 394934.88,
+          "published": "2026-12-16",
+          "month": "2026-12",
+          "start_date": "2026-11-22",
+          "end_date": "2029-10-30"
         },
         {
           "id": "CN4293770",
@@ -802,18 +862,6 @@
           "end_date": "2027-12-30"
         },
         {
-          "id": "CN4295842",
-          "url_id": "cc8f2f7f-516f-49af-b2a2-f76e3014b073",
-          "title": "Contractor Services",
-          "agency": "Australian Criminal Intelligence Commission",
-          "supplier": "Emanate Technology; e2 Cyber",
-          "value_aud": 380279.46,
-          "published": "2026-12-16",
-          "month": "2026-12",
-          "start_date": "2027-01-10",
-          "end_date": "2028-01-09"
-        },
-        {
           "id": "CN4295850",
           "url_id": "0065c1aa-7b60-41ff-9724-9a819ed15130",
           "title": "Temporary Personnel",
@@ -847,6 +895,18 @@
           "published": "2026-12-16",
           "month": "2026-12",
           "start_date": "2026-12-31",
+          "end_date": "2027-12-30"
+        },
+        {
+          "id": "CN4295949",
+          "url_id": "8fd90933-79e1-48f3-af02-3a7da8a545a9",
+          "title": "LH - ETG - Data Factory Engineer",
+          "agency": "Australian Electoral Commission",
+          "supplier": "AUREC PTY LTD",
+          "value_aud": 358518.16,
+          "published": "2026-12-16",
+          "month": "2026-12",
+          "start_date": "2026-12-06",
           "end_date": "2027-12-30"
         },
         {
@@ -970,18 +1030,6 @@
           "end_date": "2027-08-17"
         },
         {
-          "id": "CN4295807",
-          "url_id": "f2996725-3378-40dd-94f6-c442e41e50fd",
-          "title": "Pump Equipment",
-          "agency": "Department of Defence",
-          "supplier": "RHEINMETALL DEFENCE AUSTRALIA PTY LTD",
-          "value_aud": 308562.1,
-          "published": "2026-12-16",
-          "month": "2026-12",
-          "start_date": "2026-11-25",
-          "end_date": "2028-03-26"
-        },
-        {
           "id": "CN4293771",
           "url_id": "b3ab1888-ed3d-4a9f-b574-f4c50a7b1fa1",
           "title": "Support Services",
@@ -1052,6 +1100,18 @@
           "month": "2026-12",
           "start_date": "2026-11-27",
           "end_date": "2027-11-26"
+        },
+        {
+          "id": "CN4295977",
+          "url_id": "00bf2ea9-6c1b-4110-912b-b4cfc8bfec2b",
+          "title": "Climate Resilient Communities Mid-Term Review",
+          "agency": "Department of Foreign Affairs and Trade - Australian Aid Program",
+          "supplier": "INTERNATIONAL ORGANISATION DEVELOPMENT LIMITED (IOD PARC)",
+          "value_aud": 297156.25,
+          "published": "2026-12-16",
+          "month": "2026-12",
+          "start_date": "2026-11-30",
+          "end_date": "2027-05-29"
         },
         {
           "id": "CN4295927",
@@ -1186,18 +1246,6 @@
           "end_date": "2027-03-30"
         },
         {
-          "id": "CN4295800",
-          "url_id": "619ea239-f0a8-4f13-aa1f-2e87a701e531",
-          "title": "Aircraft Equipment Repairs",
-          "agency": "Department of Defence",
-          "supplier": "GASTOPS LTD",
-          "value_aud": 248553.11,
-          "published": "2026-12-16",
-          "month": "2026-12",
-          "start_date": "2026-11-29",
-          "end_date": "2027-05-30"
-        },
-        {
           "id": "CN4295938",
           "url_id": "1663f92e-00fe-4434-b229-e432f52c8c86",
           "title": "LH-ID-.Net Developer",
@@ -1294,6 +1342,18 @@
           "end_date": "2027-06-29"
         },
         {
+          "id": "CN4295967",
+          "url_id": "fc75a937-fc0e-40b1-a3ac-4fb1a4b1bf43",
+          "title": "Independent Evaluation of KINETIK Hub (Phase 1)  (Indonesia)",
+          "agency": "Department of Foreign Affairs and Trade - Australian Aid Program",
+          "supplier": "ALINEA INTERNATIONAL PTY LTD",
+          "value_aud": 213958.8,
+          "published": "2026-12-16",
+          "month": "2026-12",
+          "start_date": "2026-12-14",
+          "end_date": "2027-06-29"
+        },
+        {
           "id": "CN4292294",
           "url_id": "c231dc34-4d8c-42f2-90ca-d090826c7c85",
           "title": "Canola has been planted across a broader range of soil types in 2026, including lighter sandy country where weaker crop performance is now being observed. Local observations and discussions with growers, consultants and researchers have identified potassium (K) and sulphur (S) as possible constraints. This two-year project will establish replicated N x K and N x S response trials, using three nitrogen rates and holding phosphorus constant, to determine whether K or S is limiting canola performance on lighter sands and whether any response is economic. DPIRD Geraldton, CSBP and Mingenew-Irwin Group will deliver the trial, testing and extension, with results shared through field activities, the Spring Field Day, Trials Review Day and MIG Annual Trials Book.",
@@ -1315,6 +1375,18 @@
           "published": "2026-12-01",
           "month": "2026-12",
           "start_date": "2026-11-25",
+          "end_date": "2027-06-29"
+        },
+        {
+          "id": "CN4295945",
+          "url_id": "5702ddc8-4c93-426c-bdf9-7f82e6a0fadf",
+          "title": "LH - ETG - Scrum Master",
+          "agency": "Australian Electoral Commission",
+          "supplier": "BLACKROC CONTINGENT PTY LTD",
+          "value_aud": 211076.37,
+          "published": "2026-12-16",
+          "month": "2026-12",
+          "start_date": "2026-12-06",
           "end_date": "2027-06-29"
         },
         {
@@ -1426,18 +1498,6 @@
           "end_date": "2027-06-29"
         },
         {
-          "id": "CN4295806",
-          "url_id": "9b0673d1-b706-4e2b-af2d-ae78d6a1d317",
-          "title": "Ship Equipment",
-          "agency": "Department of Defence",
-          "supplier": "HENSOLDT AUSTRALIA PTY LTD",
-          "value_aud": 186851.12,
-          "published": "2026-12-16",
-          "month": "2026-12",
-          "start_date": "2026-11-26",
-          "end_date": "2027-06-10"
-        },
-        {
           "id": "CN4295669",
           "url_id": "b56b2ac9-86c8-485c-b16c-362e5d362034",
           "title": "Management support services",
@@ -1472,18 +1532,6 @@
           "month": "2026-12",
           "start_date": "2026-11-01",
           "end_date": "2027-10-31"
-        },
-        {
-          "id": "CN4295805",
-          "url_id": "7546b655-0989-4b33-845d-0f212f0c8218",
-          "title": "Weapon Spare Parts",
-          "agency": "Department of Defence",
-          "supplier": "TECHNICAL CERAMICS AUSTRALIA",
-          "value_aud": 184112.5,
-          "published": "2026-12-16",
-          "month": "2026-12",
-          "start_date": "2026-11-26",
-          "end_date": "2027-02-26"
         },
         {
           "id": "CN4293713",
@@ -1582,28 +1630,16 @@
           "end_date": "2027-05-30"
         },
         {
-          "id": "CN4295834",
-          "url_id": "ff6840eb-8870-4ee2-ba6b-38b7a436dbc0",
-          "title": "Budget Tool",
-          "agency": "Independent Parliamentary Expenses Authority",
-          "supplier": "NEOTERIC CONSULTING",
-          "value_aud": 174158.0,
+          "id": "CN4295947",
+          "url_id": "8fb85ddb-0c55-4bb3-af4d-e41d19ceb52a",
+          "title": "LH - Test Lead",
+          "agency": "Australian Electoral Commission",
+          "supplier": "The Trustee for The ARAZA Unit Trust",
+          "value_aud": 172470.98,
           "published": "2026-12-16",
           "month": "2026-12",
-          "start_date": "2026-11-19",
-          "end_date": "2027-07-30"
-        },
-        {
-          "id": "CN4295810",
-          "url_id": "b143f53b-e46a-4004-93d0-d7324ca725df",
-          "title": "Maintenance Equipment",
-          "agency": "Department of Defence",
-          "supplier": "QINETIQ - AIR AFFAIRS AIR AFFAIRS (AUSTRALIA) PTY. LTD",
-          "value_aud": 173830.45,
-          "published": "2026-12-16",
-          "month": "2026-12",
-          "start_date": "2026-11-05",
-          "end_date": "2026-12-02"
+          "start_date": "2026-12-06",
+          "end_date": "2027-06-29"
         },
         {
           "id": "CN4293691",
@@ -1738,6 +1774,18 @@
           "end_date": "2027-11-11"
         },
         {
+          "id": "CN4295972",
+          "url_id": "dc6c19ad-06b9-401d-b36f-15be186b2afa",
+          "title": "Thematic Evaluation of Australia's Support to Cambodia's Knowledge Sector (Cambodia)",
+          "agency": "Department of Foreign Affairs and Trade - Australian Aid Program",
+          "supplier": "PALLADIUM INTERNATIONAL PTY LTD",
+          "value_aud": 140415.0,
+          "published": "2026-12-16",
+          "month": "2026-12",
+          "start_date": "2026-12-09",
+          "end_date": "2027-03-18"
+        },
+        {
           "id": "CN4295923",
           "url_id": "7a341b47-8b3b-4869-ba38-90b913f41356",
           "title": "Pumps",
@@ -1858,18 +1906,6 @@
           "end_date": "2027-05-13"
         },
         {
-          "id": "CN4295809",
-          "url_id": "6b565560-4402-449d-9c30-3d39daf39a0d",
-          "title": "Research Equipment",
-          "agency": "Department of Defence",
-          "supplier": "NOVUS ENGINEERING PTY LTD",
-          "value_aud": 128216.0,
-          "published": "2026-12-16",
-          "month": "2026-12",
-          "start_date": "2026-11-29",
-          "end_date": "2027-04-29"
-        },
-        {
           "id": "CN4292338",
           "url_id": "36e28b5c-7f39-4662-bab4-a203570729e5",
           "title": "Residential Lease",
@@ -1942,6 +1978,18 @@
           "end_date": "2027-06-29"
         },
         {
+          "id": "CN4295969",
+          "url_id": "4c17d57e-94cf-4548-8e13-d4f93edd3390",
+          "title": "Design Specialist to support Global and Regional Health Portfolio Planning (Canberra)",
+          "agency": "Department of Foreign Affairs and Trade - Australian Aid Program",
+          "supplier": "ALINEA INTERNATIONAL PTY LTD",
+          "value_aud": 110506.0,
+          "published": "2026-12-16",
+          "month": "2026-12",
+          "start_date": "2026-12-10",
+          "end_date": "2027-05-03"
+        },
+        {
           "id": "CN4295902",
           "url_id": "27c5f716-56ca-46a5-9fb7-0d27ca304d3d",
           "title": "Support Services",
@@ -1952,18 +2000,6 @@
           "month": "2026-12",
           "start_date": "2026-12-13",
           "end_date": "2027-06-29"
-        },
-        {
-          "id": "CN4295836",
-          "url_id": "62c21370-8db8-4290-a29b-5a378f3ca410",
-          "title": "Website Support & Maintenance",
-          "agency": "Independent Parliamentary Expenses Authority",
-          "supplier": "MORPHT PTY LTD",
-          "value_aud": 110000.0,
-          "published": "2026-12-16",
-          "month": "2026-12",
-          "start_date": "2027-01-03",
-          "end_date": "2028-12-30"
         },
         {
           "id": "CN4293618",
@@ -2170,18 +2206,6 @@
           "end_date": "2027-11-30"
         },
         {
-          "id": "CN4295803",
-          "url_id": "f3b11d3c-07ad-4ca3-bf24-bc8f67e50456",
-          "title": "Telecommunications Services",
-          "agency": "Department of Defence",
-          "supplier": "TELSTRA LIMITED",
-          "value_aud": 82109.35,
-          "published": "2026-12-16",
-          "month": "2026-12",
-          "start_date": "2026-11-15",
-          "end_date": "2027-03-07"
-        },
-        {
           "id": "CN4295904",
           "url_id": "92866971-62de-4123-90d2-c2c82da5243a",
           "title": "Vehicle Maintenance",
@@ -2240,18 +2264,6 @@
           "month": "2026-12",
           "start_date": "2026-11-29",
           "end_date": "2027-03-25"
-        },
-        {
-          "id": "CN4295846",
-          "url_id": "e856f0d2-c364-432c-90ba-a293af1179ba",
-          "title": "Media Monitoring Services",
-          "agency": "Federal Court of Australia",
-          "supplier": "Streem Pty Ltd",
-          "value_aud": 79002.0,
-          "published": "2026-12-16",
-          "month": "2026-12",
-          "start_date": "2026-11-29",
-          "end_date": "2029-12-30"
         },
         {
           "id": "CN4293622",
@@ -2326,6 +2338,18 @@
           "end_date": "2026-11-29"
         },
         {
+          "id": "CN4295974",
+          "url_id": "ffd5cc49-ef4c-4d1b-88e3-81a248390e79",
+          "title": "Rapid Review for the Fiji Program Support Platform  (Fiji)",
+          "agency": "Department of Foreign Affairs and Trade - Australian Aid Program",
+          "supplier": "NOSSAL INSTITUTE LIMITED",
+          "value_aud": 70568.52,
+          "published": "2026-12-16",
+          "month": "2026-12",
+          "start_date": "2026-12-09",
+          "end_date": "2027-02-27"
+        },
+        {
           "id": "CN4295648",
           "url_id": "e6c283f8-72b5-4b84-8dbc-9e5f5138b4ef",
           "title": "Fleet Vehicle",
@@ -2384,30 +2408,6 @@
           "month": "2026-12",
           "start_date": "2026-08-31",
           "end_date": "2027-08-30"
-        },
-        {
-          "id": "CN4295537",
-          "url_id": "b1a38336-cbf6-4504-b619-7162966ae41c",
-          "title": "Purchase of Oil and Lubricants for IOTPS Generators",
-          "agency": "Department of Infrastructure, Transport, Regional Development, Communications, Sport and the Arts",
-          "supplier": "STATEWIDE OIL DISTRIBUTOR",
-          "value_aud": 64860.17,
-          "published": "2026-12-15",
-          "month": "2026-12",
-          "start_date": "2026-12-08",
-          "end_date": "2027-02-25"
-        },
-        {
-          "id": "CN4295804",
-          "url_id": "0a2062c9-15b1-4818-ac8b-939ff1231698",
-          "title": "Computer Equipment",
-          "agency": "Department of Defence",
-          "supplier": "HEWLETT PACKARD AUSTRALIA LTD",
-          "value_aud": 64718.17,
-          "published": "2026-12-16",
-          "month": "2026-12",
-          "start_date": "2026-11-29",
-          "end_date": "2027-06-29"
         }
       ]
     },
@@ -7230,8 +7230,8 @@
     {
       "month": "2026-09",
       "label": "September 2026",
-      "count": 478,
-      "total_value": 373572184.71,
+      "count": 477,
+      "total_value": 373540789.08,
       "contracts": [
         {
           "id": "CN4277004",
